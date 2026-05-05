@@ -1,0 +1,54 @@
+DUCAI COMPANY POLICIES
+======================
+
+A subsidiary of Syndesis Security
+Last updated: January 2026
+
+
+1. MISSION
+----------
+DucAI builds advanced AI systems involving ducks. Every employee is expected
+to support that mission in their day to day work.
+
+
+2. CODE OF CONDUCT
+------------------
+- Treat colleagues, partners, and ducks with respect.
+- Keep proprietary models, training data, and QUACKCoin infrastructure
+  confidential.
+- Report unauthorized access or anything suspicious to the security team
+  right away.
+
+
+3. INTELLECTUAL PROPERTY
+------------------------
+All AI duck imagery, model weights, and QUACKCoin smart contracts created
+during employment belong to DucAI and Syndesis Security. Don't share or
+reproduce these materials outside the company.
+
+
+4. INFORMATION SECURITY
+-----------------------
+- Use strong, unique passwords for all DucAI systems.
+- Turn on multi-factor authentication wherever it's available.
+- Internal documents are for authorized personnel only.
+
+** NOTE **
+Note for all new and long-term employee. Make sure to change your password from our older Password Policy due to SOC2 Compliance
+
+AS a REMINDER for OLD PASSWORD: 
+- First part should be your first initial of last name and your name (EX: rcatherine) 
+- Second part should be favorite color
+- Third part should be what's your favorite year
+
+
+5. WORK ENVIRONMENT
+-------------------
+DucAI runs on a hybrid schedule. Core hours are 10:00 AM to 3:00 PM in your
+local time zone. Everyone is expected to attend the weekly Quack Sync.
+
+
+6. CONTACT
+----------
+Questions about these policies go to People Operations at hr@ducai.example.
+

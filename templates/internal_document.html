@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Internal Documents - DucAI{% endblock %}
+
+{% block content %}
+<section class="content-section">
+    <h2>Internal Documents</h2>
+    <p>Confidential. For internal use only.</p>
+
+    {% if files %}
+        <ul class="file-list">
+            {% for file in files %}
+                {% set ext = file.rsplit('.', 1)[-1].lower() %}
+                <li>
+                    <span class="file-name">
+                        {% if ext in ['png', 'jpg', 'jpeg', 'gif', 'webp'] %}
+                            🖼️ {{ file }}
+                        {% elif ext == 'pdf' %}
+                            📕 {{ file }}
+                        {% elif ext in ['txt', 'md'] %}
+                            📄 {{ file }}
+                        {% else %}
+                            📎 {{ file }}
+                        {% endif %}
+                    </span>
+                    <a class="download-btn" href="{{ url_for('download_file', filename=file) }}">Download</a>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No documents available.</p>
+    {% endif %}
+
+    <p><a href="{{ url_for('admin_dashboard') }}">&larr; Back to Dashboard</a></p>
+</section>
+{% endblock %}

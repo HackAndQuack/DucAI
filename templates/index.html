@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}DucAI{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <img src="{{ url_for('static', filename='images/ducai_logo.png') }}" alt="DucAI" class="hero-logo">
+    <h1>Welcome to DucAI</h1>
+    <p class="tagline">Smart ducks. Smarter AI.</p>
+</section>
+
+<section class="content-section">
+    <h2>What We Do</h2>
+    <p>
+        DucAI builds AI tools focused on one thing: ducks. We generate duck images,
+        run research on duck behavior, and power the QUACKCoin economy. Our work sits
+        at the intersection of waterfowl and machine learning, and we like it that way.
+    </p>
+</section>
+
+<section class="content-section feature-grid">
+    <div class="feature-card">
+        <h3>AI Duck Images</h3>
+        <p>
+            Our image models can generate just about any duck you can think of.
+            Mallards, mandarins, rubber ducks, ducks that don't exist yet. You ask,
+            we render.
+        </p>
+    </div>
+    <div class="feature-card">
+        <h3>QUACKCoin</h3>
+        <p>
+            QUACKCoin is the cryptocurrency built around our duck ecosystem. Mine it,
+            trade it, or hold it. Every transaction helps fund more duck research.
+        </p>
+    </div>
+    <div class="feature-card">
+        <h3>Research First</h3>
+        <p>
+            We publish, we share, and we keep iterating. Our team runs experiments
+            every week and pushes new model updates whenever they're ready.
+        </p>
+    </div>
+</section>
+{% endblock %}

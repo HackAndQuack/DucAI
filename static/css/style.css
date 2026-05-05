@@ -1,0 +1,225 @@
+/* Reset & base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(180deg, #e8f4fd 0%, #ffffff 100%);
+    color: #1f3a5f;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+}
+
+/* Header / nav */
+header {
+    background: #ffffff;
+    border-bottom: 2px solid #2196f3;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.navbar {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1.5rem;
+}
+
+.logo-link { display: flex; align-items: center; }
+
+.logo {
+    height: 50px;
+    width: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: #1f3a5f;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover { color: #2196f3; }
+
+/* Main */
+main {
+    flex: 1;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 2.5rem 1rem;
+}
+
+.hero-logo {
+    height: 140px;
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    color: #1565c0;
+    margin-bottom: 0.5rem;
+}
+
+.tagline {
+    font-size: 1.2rem;
+    color: #4a6b8c;
+    font-style: italic;
+}
+
+/* Content sections */
+.content-section {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.content-section h2 {
+    color: #1565c0;
+    margin-bottom: 1rem;
+}
+
+.content-section p {
+    margin-bottom: 1rem;
+}
+
+/* Feature grid */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+.feature-card {
+    background: #ffffff;
+    padding: 1.75rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border-top: 4px solid #2196f3;
+}
+
+.feature-card h3 {
+    color: #1565c0;
+    margin-bottom: 0.75rem;
+}
+
+/* Login form */
+.login-section {
+    max-width: 420px;
+    margin: 2rem auto;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.login-form label {
+    font-weight: 600;
+}
+
+.login-form input {
+    padding: 0.65rem;
+    border: 1px solid #cbd6e2;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.login-form button {
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    background: #2196f3;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.login-form button:hover { background: #1976d2; }
+
+.error {
+    color: #c62828;
+    background: #ffebee;
+    padding: 0.6rem;
+    border-radius: 6px;
+}
+
+/* Admin */
+.admin-menu {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.admin-menu li { margin: 0.5rem 0; }
+
+.admin-menu a {
+    color: #1565c0;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.admin-menu a:hover { text-decoration: underline; }
+
+/* File list */
+.file-list {
+    list-style: none;
+    margin: 1rem 0;
+}
+
+.file-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.85rem 1rem;
+    background: #f5f9fd;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+.file-name { font-weight: 500; }
+
+.download-btn {
+    background: #2196f3;
+    color: white;
+    padding: 0.4rem 0.9rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.download-btn:hover { background: #1976d2; }
+
+/* Footer */
+footer {
+    background: #1f3a5f;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
